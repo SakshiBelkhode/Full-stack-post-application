@@ -1,7 +1,7 @@
 const express = require('express');
 const multer = require('multer');
 const uploadFile = require("./services/storage.service")
-const postModel = require("./models/post.model")
+const postModel = require("./models/post.models")
 const cors = require("cors")
 
 
